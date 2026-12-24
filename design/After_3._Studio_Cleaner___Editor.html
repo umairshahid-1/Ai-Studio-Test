@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>After 3. Studio Cleaner &amp; Editor — Hush Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="44ed6a3d18195750===../../tailwind-v2.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'studio-amber': '#F6C15C',
+        'dark-primary': '#6EE7A8',
+        'dark-on-primary': '#00381F',
+        'dark-primary-container': '#0F5233',
+        'dark-on-primary-container': '#C4F8DA',
+        'dark-secondary': '#FF8A65',
+        'dark-on-secondary': '#4D1400',
+        'dark-secondary-container': '#7A2408',
+        'dark-on-secondary-container': '#FFDAD0',
+        'dark-tertiary': '#F6C15C',
+        'dark-on-tertiary': '#3E2A00',
+        'dark-tertiary-container': '#5A3F00',
+        'dark-on-tertiary-container': '#FFE09D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E110F',
+        'dark-on-background': '#E6EAE5',
+        'dark-surface': '#0E110F',
+        'dark-surface-dim': '#090B0A',
+        'dark-surface-bright': '#2A302C',
+        'dark-surface-container-lowest': '#090B0A',
+        'dark-surface-container-low': '#161A17',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#262B28',
+        'dark-surface-container-highest': '#313733',
+        'dark-on-surface': '#E6EAE5',
+        'dark-surface-variant': '#262B28',
+        'dark-on-surface-variant': '#B4BEB7',
+        'dark-outline': '#8A948D',
+        'dark-outline-variant': '#3A423D',
+        'dark-inverse-surface': '#E6EAE5',
+        'dark-inverse-on-surface': '#1C211E',
+        'dark-inverse-primary': '#006C43',
+      },
+      borderRadius: {
+        'xs': '6px',
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Bricolage Grotesque"', 'sans-serif'],
+        'headline': ['"Bricolage Grotesque"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-rounded { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[412px] mx-auto flex flex-col justify-between px-page-margin pt-gutter-sm pb-gutter-xs bg-dark-surface">
+    <!-- Top OS Status Bar + Contextual Header -->
+    <div class="flex flex-col gap-1.5">
+      <div class="h-6 flex items-center justify-between px-gutter-xs text-dark-on-surface-variant" aria-hidden="true">
+        <span class="font-mono text-mono-sm tabular-nums text-dark-on-surface">9:41</span>
+        <div class="flex items-center gap-1.5">
+          <span class="material-symbols-rounded text-[16px]">signal_cellular_alt</span>
+          <span class="material-symbols-rounded text-[16px]">wifi</span>
+          <span class="material-symbols-rounded text-[16px]">battery_full</span>
+        </div>
+      </div>
+
+      <header class="flex items-center justify-between gap-gutter-sm">
+        <button type="button" aria-label="Back to Studio Hub" class="w-12 h-12 rounded-full bg-dark-surface-container-high text-dark-on-surface inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-rounded text-[22px]">arrow_back</span>
+        </button>
+
+        <div class="min-w-0 flex-1">
+          <h1 data-design-text-token="title-sm" class="font-title text-title-sm text-dark-on-surface truncate">Morning Vlog — Train Station.mp4</h1>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">02:14 • 48 kHz • 1080p</p>
+        </div>
+
+        <button type="button" aria-label="Reset Controls" class="w-12 h-12 rounded-full bg-dark-surface-container-high text-dark-on-surface inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-rounded text-[20px]">restart_alt</span>
+        </button>
+      </header>
+    </div>
+
+    <!-- Main Studio Workspace -->
+    <main class="flex flex-col gap-gutter-sm my-auto">
+      <!-- 16:9 Video Preview + Dual-Layer Waveform Timeline -->
+      <section class="rounded-lg bg-dark-surface-container-low p-gutter-sm flex flex-col gap-gutter-sm" aria-label="Video Preview and Waveform">
+        <!-- Crisp 16:9 Video Frame -->
+        <div class="relative w-full aspect-video rounded-sm overflow-hidden bg-dark-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrASyY57NeKqbeH8UuuJKAE_groVx3U33-KgAXgbmHqAYJqNcQtTySiEV-IhGVEyjmfC6mAQcMKVLZR-ppAklLem2Dg_Wbm_JJWpecSZ3QxygSYZPPXzHIgCpUW0N0EII8K_NC07ieh24ll-KQrJBykts6i1eiHnP0pQFAYGUvgHH56pOlsFWK0OCCG2GMFGV-wwRu5RJOCAtoBR-v5MQxFvBLRGBqVR7Uiwrp7cnUpcUoP583_hw9-9ioU1Xg" alt="Morning Vlog — Train Station frame preview" class="w-full h-full object-cover" data-stitch-original-src="3b2cd21312ae02b7===../../images/train_station_vlog.jpg">
+          <div class="absolute bottom-2 left-2 right-2 flex items-center justify-between">
+            <span class="px-2 py-0.5 rounded-full bg-dark-surface-container-lowest text-dark-on-surface font-mono text-mono-sm tabular-nums opacity-90">00:46 / 02:14</span>
+            <span class="px-2 py-0.5 rounded-full bg-dark-primary-container text-dark-primary font-mono text-mono-sm">48 kHz</span>
+          </div>
+        </div>
+
+        <!-- Trim & Dual-Layer Waveform Track (Removed Noise Silhouette + Cleaned Voice) -->
+        <div class="flex items-center justify-between px-1">
+          <div class="inline-flex items-center gap-1">
+            <span class="material-symbols-rounded text-[16px] text-dark-primary">content_cut</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">Trim</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">00:08 — 02:04</span>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-primary tabular-nums">-18.4 dB floor</span>
+        </div>
+
+        <div class="relative h-16 w-full rounded-sm bg-dark-surface-container-lowest flex items-center px-1 overflow-hidden">
+          <!-- Left Trimmed-Out Zone -->
+          <div class="w-4 h-full bg-dark-surface-container opacity-70 shrink-0"></div>
+          <!-- Left Trim Grabber -->
+          <div class="w-2.5 h-12 rounded-full bg-dark-primary flex items-center justify-center shrink-0">
+            <span class="w-0.5 h-6 rounded-full bg-dark-on-primary"></span>
+          </div>
+
+          <!-- Dual-Layer 60-Bar Waveform -->
+          <div class="flex-1 h-full px-1 flex items-center">
+            <svg viewBox="0 0 260 56" class="w-full h-12" preserveAspectRatio="none" aria-hidden="true">
+              <!-- Ghosted Original Noise Silhouette -->
+              <rect x="2" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="6" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="10" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="14" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="18" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="22" y="6" width="2" height="44" rx="1" fill="#313733"></rect><rect x="26" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="30" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="34" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="38" y="4" width="2" height="48" rx="1" fill="#313733"></rect><rect x="42" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="46" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="50" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="54" y="6" width="2" height="44" rx="1" fill="#313733"></rect><rect x="58" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="62" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="66" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="70" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="74" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="78" y="6" width="2" height="44" rx="1" fill="#313733"></rect><rect x="82" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="86" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="90" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="94" y="4" width="2" height="48" rx="1" fill="#313733"></rect><rect x="98" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="102" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="106" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="110" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="114" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="118" y="6" width="2" height="44" rx="1" fill="#313733"></rect><rect x="122" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="126" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="130" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="134" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="138" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="142" y="6" width="2" height="44" rx="1" fill="#313733"></rect><rect x="146" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="150" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="154" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="158" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="162" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="166" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="170" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="174" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="178" y="6" width="2" height="44" rx="1" fill="#313733"></rect><rect x="182" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="186" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="190" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="194" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="198" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="202" y="6" width="2" height="44" rx="1" fill="#313733"></rect><rect x="206" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="210" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="214" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="218" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="222" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="226" y="8" width="2" height="40" rx="1" fill="#313733"></rect><rect x="230" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="234" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="238" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="242" y="10" width="2" height="36" rx="1" fill="#313733"></rect><rect x="246" y="14" width="2" height="28" rx="1" fill="#313733"></rect><rect x="250" y="12" width="2" height="32" rx="1" fill="#313733"></rect><rect x="254" y="14" width="2" height="28" rx="1" fill="#313733"></rect>
+
+              <!-- Crisp Cleaned Voice Envelope -->
+              <rect x="2" y="24" width="2" height="8" rx="1" fill="#6EE7A8"></rect><rect x="6" y="20" width="2" height="16" rx="1" fill="#6EE7A8"></rect><rect x="10" y="22" width="2" height="12" rx="1" fill="#6EE7A8"></rect><rect x="14" y="14" width="2" height="28" rx="1" fill="#6EE7A8"></rect><rect x="18" y="24" width="2" height="8" rx="1" fill="#6EE7A8"></rect><rect x="22" y="10" width="2" height="36" rx="1" fill="#6EE7A8"></rect><rect x="26" y="18" width="2" height="20" rx="1" fill="#6EE7A8"></rect><rect x="30" y="22" width="2" height="12" rx="1" fill="#6EE7A8"></rect><rect x="34" y="16" width="2" height="24" rx="1" fill="#6EE7A8"></rect><rect x="38" y="8" width="2" height="40" rx="1" fill="#6EE7A8"></rect><rect x="42" y="18" width="2" height="20" rx="1" fill="#6EE7A8"></rect><rect x="46" y="24" width="2" height="8" rx="1" fill="#6EE7A8"></rect><rect x="50" y="14" width="2" height="28" rx="1" fill="#6EE7A8"></rect><rect x="54" y="10" width="2" height="36" rx="1" fill="#6EE7A8"></rect><rect x="58" y="20" width="2" height="16" rx="1" fill="#6EE7A8"></rect><rect x="62" y="24" width="2" height="8" rx="1" fill="#6EE7A8"></rect><rect x="66" y="18" width="2" height="20" rx="1" fill="#6EE7A8"></rect><rect x="70" y="14" width="2" height="28" rx="1" fill="#6EE7A8"></rect><rect x="74" y="22" width="2" height="12" rx="1" fill="#6EE7A8"></rect><rect x="78" y="10" width="2" height="36" rx="1" fill="#6EE7A8"></rect><rect x="82" y="16" width="2" height="24" rx="1" fill="#6EE7A8"></rect><rect x="86" y="24" width="2" height="8" rx="1" fill="#6EE7A8"></rect><rect x="90" y="14" width="2" height="28" rx="1" fill="#6EE7A8"></rect><rect x="94" y="8" width="2" height="40" rx="1" fill="#6EE7A8"></rect>
+              <!-- Remaining bars after playhead -->
+              <rect x="98" y="18" width="2" height="20" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="106" y="14" width="2" height="28" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="114" y="18" width="2" height="20" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="122" y="22" width="2" height="12" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="130" y="14" width="2" height="28" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="138" y="20" width="2" height="16" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="146" y="18" width="2" height="20" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="154" y="14" width="2" height="28" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="162" y="22" width="2" height="12" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="170" y="24" width="2" height="8" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="178" y="10" width="2" height="36" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="186" y="18" width="2" height="20" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="194" y="24" width="2" height="8" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="202" y="10" width="2" height="36" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="210" y="24" width="2" height="8" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="218" y="18" width="2" height="20" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="226" y="14" width="2" height="28" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="234" y="18" width="2" height="20" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="242" y="18" width="2" height="20" rx="1" fill="#6EE7A8" opacity="0.55"></rect><rect x="250" y="22" width="2" height="12" rx="1" fill="#6EE7A8" opacity="0.55"></rect>
+
+              <!-- Playhead Scrubber -->
+              <rect x="96" y="2" width="2" height="52" rx="1" fill="#FF8A65"></rect>
+              <circle cx="97" cy="4" r="3" fill="#FF8A65"></circle>
+            </svg>
+          </div>
+
+          <!-- Right Trim Grabber -->
+          <div class="w-2.5 h-12 rounded-full bg-dark-primary flex items-center justify-center shrink-0">
+            <span class="w-0.5 h-6 rounded-full bg-dark-on-primary"></span>
+          </div>
+          <!-- Right Trimmed-Out Zone -->
+          <div class="w-4 h-full bg-dark-surface-container opacity-70 shrink-0"></div>
+        </div>
+      </section>
+
+      <!-- Connected Button Group: Before / After A/B Live Toggle -->
+      <section class="grid grid-cols-2 gap-1.5" aria-label="Before and After Comparison">
+        <button type="button" class="h-12 rounded-l-full rounded-r-xs bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-md inline-flex items-center justify-center">
+          <span data-design-text-token="label-md">Original</span>
+        </button>
+        <button type="button" class="h-12 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-md inline-flex items-center justify-center gap-1.5">
+          <span class="material-symbols-rounded text-[18px]">hearing</span>
+          <span data-design-text-token="label-md">Cleaned</span>
+        </button>
+      </section>
+
+      <!-- M3 Expressive Chunky Slider + Engine Mode -->
+      <section class="rounded-lg bg-dark-surface-container-low p-gutter-md flex flex-col gap-gutter-md" aria-label="Noise Reduction Controls">
+        <!-- Chunky 16dp M3 Expressive Slider: Noise Reduction -->
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Noise Reduction</span>
+            <span data-design-text-token="mono-md" class="px-2 py-0.5 rounded-full bg-dark-primary-container font-mono text-mono-md text-dark-primary tabular-nums">85%</span>
+          </div>
+          <div class="relative h-6 flex items-center">
+            <div class="w-full h-4 rounded-full bg-dark-surface-container-highest flex items-center justify-between pr-1.5 overflow-hidden">
+              <div class="h-full w-5/6 rounded-full bg-dark-primary"></div>
+              <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface-variant"></span>
+            </div>
+            <!-- Vertical Capsule Handle -->
+            <div class="absolute left-[82%] w-1.5 h-6 rounded-full bg-dark-on-surface ring-4 ring-dark-surface-container-low"></div>
+          </div>
+        </div>
+
+        <!-- Connected Button Group: Engine Mode -->
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Engine</span>
+          <div class="grid grid-cols-2 gap-1 flex-1 max-w-[230px]">
+            <button type="button" class="h-10 rounded-l-full rounded-r-xs bg-dark-surface-container-high text-dark-on-surface-variant font-label text-label-sm">Fast</button>
+            <button type="button" class="h-10 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Heavy Noise</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Voice Presets (Connected Pill Strip) -->
+      <section class="flex flex-col gap-1.5" aria-label="Voice Presets">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant px-1">Voice Presets</span>
+        <div class="grid grid-cols-4 gap-1">
+          <button type="button" class="h-11 rounded-l-full rounded-r-xs bg-dark-surface-container text-dark-on-surface font-label text-label-sm">Natural</button>
+          <button type="button" class="h-11 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">Podcast</button>
+          <button type="button" class="h-11 rounded-xs bg-dark-surface-container text-dark-on-surface font-label text-label-sm">Warm</button>
+          <button type="button" class="h-11 rounded-r-full rounded-l-xs bg-dark-surface-container text-dark-on-surface font-label text-label-sm">Loud &amp; Clear</button>
+        </div>
+      </section>
+
+      <!-- Chunky 16dp M3 Expressive Slider: Volume Boost + Limiter -->
+      <section class="rounded-lg bg-dark-surface-container-low p-gutter-md flex flex-col gap-2" aria-label="Volume Boost">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-dark-on-surface">Volume Boost</span>
+            <span data-design-text-token="mono-sm" class="px-2 py-0.5 rounded-full bg-dark-tertiary-container text-dark-tertiary font-mono text-mono-sm tabular-nums">-1 dBFS Limiter</span>
+          </div>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-primary tabular-nums">180%</span>
+        </div>
+        <div class="relative h-6 flex items-center">
+          <div class="w-full h-4 rounded-full bg-dark-surface-container-highest flex items-center justify-between pr-1.5 overflow-hidden">
+            <div class="h-full w-2/5 rounded-full bg-dark-primary"></div>
+            <span class="w-1.5 h-1.5 rounded-full bg-dark-on-surface-variant"></span>
+          </div>
+          <div class="absolute left-[40%] w-1.5 h-6 rounded-full bg-dark-on-surface ring-4 ring-dark-surface-container-low"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Transport + Export Split Dock -->
+    <footer class="flex flex-col gap-gutter-xs pt-gutter-xs">
+      <div class="h-16 rounded-full bg-dark-surface-container-high px-2 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" aria-label="Play Preview" class="w-12 h-12 rounded-full bg-dark-surface-container-highest text-dark-on-surface inline-flex items-center justify-center">
+            <span class="material-symbols-rounded text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+          </button>
+          <div class="flex flex-col">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-on-surface tabular-nums">00:46</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">/ 01:56</span>
+          </div>
+        </div>
+
+        <button type="button" class="h-12 px-gutter-xl rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+          <span class="material-symbols-rounded text-[20px]">save_alt</span>
+          <span data-design-text-token="label-lg">Export</span>
+        </button>
+      </div>
+
+      <!-- Android Gesture Pill Safe Area -->
+      <div class="h-5 flex items-center justify-center" aria-hidden="true">
+        <span class="w-28 h-1 rounded-full bg-dark-on-surface opacity-30"></span>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>
